@@ -1,4 +1,4 @@
-let number=Number(prompt("sayı giriniz:"));
+let number=Number(prompt("Sayı giriniz:"));
 function isPerfectNumber(number){
     let toplam = 0;
     
@@ -10,9 +10,9 @@ function isPerfectNumber(number){
     }
     toplam+=1+number;
     if(toplam==(number*2)){
-        console.log("mükemel sayi");
+        console.log("mükemel sayı");
     }else{
-        console.log("mükemek sayı değil.");
+        console.log("mükemel sayı değil.");
     }
 }
 isPerfectNumber(number);
